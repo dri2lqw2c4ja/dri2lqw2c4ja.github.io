@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>浽乱鹿鼎记_浽乱鹿鼎记剧情解析_浽乱鹿鼎记人物设定</title>
+<meta name="description" content="浽乱鹿鼎记官方网站，提供浽乱鹿鼎记剧情解析、浽乱鹿鼎记人物设定、章节导读与创作团队介绍，呈现乱世江湖中的家国抉择。">
+<meta name="keywords" content="浽乱鹿鼎记,浽乱鹿鼎记剧情,浽乱鹿鼎记人物,浽乱鹿鼎记解析">
+<meta name="author" content="浽乱鹿鼎记官方">
+<meta property="og:title" content="浽乱鹿鼎记_浽乱鹿鼎记剧情解析_浽乱鹿鼎记人物设定">
+<meta property="og:description" content="浽乱鹿鼎记官方网站，提供浽乱鹿鼎记剧情解析、浽乱鹿鼎记人物设定与章节导读。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141a24;
+  --ink-soft:#2b3444;
+  --paper:#f4f6f9;
+  --gold:#b9862f;
+  --gold-soft:#e0b25f;
+  --teal:#1f4b4a;
+  --teal-soft:#2e6b68;
+  --grey:#6b7789;
+  --line:#dfe4ec;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 12px 30px rgba(20,26,36,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink-soft);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{color:var(--ink);line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.2vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#fff;padding:.6rem 1rem;z-index:200;}
+.skip-link:focus{left:1rem;top:1rem;}
+:focus-visible{outline:3px solid var(--gold-soft);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--gold-soft);color:#141a24;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(20,26,36,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(224,178,95,.25);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.22rem;letter-spacing:.06em;}
+.logo .seal{
+  width:38px;height:38px;border-radius:9px;
+  background:linear-gradient(140deg,var(--gold-soft),var(--gold));
+  color:#1a1408;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+}
+.logo em{font-style:normal;font-size:.68rem;color:#c9d2e0;letter-spacing:.18em;display:block;font-weight:500;}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  color:#dbe3ee;font-size:.92rem;padding:.5rem .75rem;border-radius:8px;display:block;transition:.25s;
+}
+nav.main a:hover,nav.main a.active{background:rgba(224,178,95,.16);color:#fff;}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid rgba(224,178,95,.5);color:#fff;
+  border-radius:9px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.menu-toggle:hover{background:rgba(224,178,95,.18);}
+
+/* hero */
+.hero{
+  position:relative;color:#eef2f8;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 78% 12%,rgba(185,134,47,.30),transparent 60%),
+    linear-gradient(180deg,#141a24 0%,#1f4b4a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:100% 42px;opacity:.5;pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem;}
+.hero h1{color:#fff;}
+.hero h1 span{color:var(--gold-soft);}
+.hero p.lead{font-size:1.04rem;color:#c9d4e2;max-width:52ch;}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0 1.4rem;}
+.badge{background:rgba(255,255,255,.09);border:1px solid rgba(224,178,95,.35);color:#e8eef7;font-size:.8rem;padding:.32rem .72rem;border-radius:999px;}
+.cta-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:#1a1408;box-shadow:0 8px 22px rgba(185,134,47,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(185,134,47,.5);}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(224,178,95,.28);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;}
+.hero-card figcaption{font-size:.82rem;color:#c9d4e2;margin-top:.7rem;line-height:1.6;}
+
+/* stats */
+.stats{
+  background:#fff;border-bottom:1px solid var(--line);
+}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;}
+.stat{padding:.4rem .6rem;border-left:3px solid var(--gold);}
+.stat b{display:block;font-size:1.6rem;color:var(--ink);font-family:Georgia,"Times New Roman",serif;}
+.stat small{color:var(--grey);font-size:.85rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--gold);font-weight:700;font-size:.82rem;letter-spacing:.2em;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+.section-head p{color:var(--grey);max-width:70ch;}
+
+/* intro two-col */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start;}
+.prose p{color:var(--ink-soft);}
+figure.media{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+figure.media figcaption{font-size:.82rem;color:var(--grey);padding:.7rem .9rem;border-top:1px solid var(--line);}
+.quote{
+  border-left:4px solid var(--gold);background:#fff;padding:1rem 1.2rem;border-radius:0 var(--radius) var(--radius) 0;
+  color:var(--ink);font-weight:600;margin:1.2rem 0;
+}
+
+/* filter */
+.filter-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:0 6px 18px rgba(20,26,36,.05);}
+.filter-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;}
+input[type="search"]{
+  flex:1 1 240px;padding:.72rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfcfe;
+}
+input[type="search"]:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px rgba(224,178,95,.25);}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;}
+.tag{
+  background:#eef1f6;border:1px solid transparent;color:var(--ink-soft);font-size:.84rem;
+  padding:.36rem .85rem;border-radius:999px;cursor:pointer;transition:.22s;
+}
+.tag:hover{background:#e3e8f0;}
+.tag[aria-pressed="true"]{background:var(--teal);color:#fff;border-color:var(--teal);}
+.filter-note{font-size:.85rem;color:var(--grey);margin:.8rem 0 0;}
+
+/* grid */
+.grid{display:girid;display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:1.6rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold-soft);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card .meta{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.08em;}
+.card h3{font-size:1.05rem;margin:0;}
+.card p{font-size:.92rem;color:var(--grey);margin:0;}
+.card .foot{margin-top:auto;padding-top:.8rem;display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);}
+.like{
+  background:#f2f5f9;border:1px solid var(--line);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.like:hover{border-color:var(--gold);color:var(--gold);}
+.like[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff;}
+.fav{
+  background:transparent;border:none;font-size:.82rem;color:var(--grey);cursor:pointer;padding:.3rem;
+}
+.fav[aria-pressed="true"]{color:var(--gold);font-weight:700;}
+.empty{grid-column:1/-1;text-align:center;color:var(--grey);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* characters timeline */
+.chars{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;margin-top:1.4rem;}
+.char{display:grid;grid-template-columns:120px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;transition:.25s;}
+.char:hover{box-shadow:var(--shadow);border-color:var(--gold-soft);}
+.char img{border-radius:10px;aspect-ratio:1/1;object-fit:cover;}
+.char h3{font-size:1rem;margin-bottom:.25rem;}
+.char .role{font-size:.78rem;color:var(--gold);font-weight:700;letter-spacing:.06em;}
+.char p{font-size:.88rem;color:var(--grey);margin:.4rem 0 0;}
+
+/* timeline */
+.timeline{position:relative;margin-top:1.6rem;padding-left:1.6rem;border-left:2px solid #d8e0ea;}
+.tl-item{position:relative;padding:0 0 1.6rem .9rem;}
+.tl-item::before{content:"";position:absolute;left:-1.7rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(185,134,47,.18);}
+.tl-item h3{font-size:1.02rem;margin-bottom:.2rem;}
+.tl-item .date{font-size:.8rem;color:var(--teal-soft);font-weight:700;letter-spacing:.06em;}
+.tl-item p{font-size:.92rem;color:var(--grey);margin:.35rem 0 0;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;margin-top:1.4rem;}
+details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;transition:.2s;}
+details[open]{border-color:var(--gold-soft);box-shadow:0 8px 22px rgba(20,26,36,.07);}
+summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--gold);font-weight:800;}
+details[open] summary::after{content:"－";}
+details p{margin:.8rem 0 0;font-size:.93rem;color:var(--grey);}
+
+/* action bar / buttons in text */
+.inline-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem 1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px);}
+.mini-btn.done{background:var(--teal);color:#fff;border-color:var(--teal);}
+
+/* newsletter / cta band */
+.band{
+  background:linear-gradient(135deg,var(--teal) 0%,#173a39 60%,#141a24 100%);
+  color:#e6eef5;border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;}
+.band p{color:#bcd0dd;}
+.band .field{display:flex;gap:.6rem;flex-wrap:wrap;}
+.band input[type="email"]{flex:1 1 200px;padding:.75rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:.92rem;}
+.band input[type="email"]::placeholder{color:#b9c9d6;}
+.band .hint{font-size:.8rem;color:#a8bccb;margin-top:.6rem;}
+
+footer.site{background:#0f141d;color:#9fb0c2;padding:2.4rem 0 1.4rem;margin-top:3rem;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site h4{color:#e9eff7;font-size:.95rem;margin-bottom:.7rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+footer.site a:hover{color:var(--gold-soft);}
+footer .copy{border-top:1px solid rgba(255,255,255,.09);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--gold);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.2);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--teal);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0;}
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .intro-grid{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;}
+  nav.main{
+    width:100%;max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:340px;}
+  nav.main ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem;}
+  nav.main a{padding:.6rem .7rem;}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);}
+  .grid{grid-template-columns:1fr;}
+  .chars{grid-template-columns:1fr;}
+  .char{grid-template-columns:88px 1fr;}
+  section{padding:2.4rem 0;}
+  .hero-card{order:-1;}
+}
+@media (max-width:480px){
+  .logo em{display:none;}
+  .stats .wrap{grid-template-columns:1fr 1fr;gap:.6rem;}
+  .char{grid-template-columns:1fr;}
+  .char img{width:96px;}
+  footer.site .cols{grid-template-columns:1fr;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"浽乱鹿鼎记",
+  "alternateName":"浽乱鹿鼎记官方",
+  "description":"浽乱鹿鼎记是聚焦乱世江湖与家国抉择的原创叙事品牌，提供剧情解析、人物设定与章节导读服务。",
+  "url":"https://www.xunluanludingji.example/",
+  "logo":"https://picsum.photos/seed/xunluan-logo/200/200",
+  "foundingDate":"2019-05-18",
+  "sameAs":["https://weibo.com/","https://www.zhihu.com/"],
+  "knowsAbout":["浽乱鹿鼎记剧情","浽乱鹿鼎记人物设定","浽乱鹿鼎记章节导读"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="浽乱鹿鼎记首页">
+      <span class="seal" aria-hidden="true">浽</span>
+      <span>浽乱鹿鼎记<em>XUNLUAN LU DING JI</em></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">作品概览</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#roles">人物设定</a></li>
+        <li><a href="#timeline">创作年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>浽乱鹿鼎记：乱世之中，<span>以信义为鼎，以人心为书</span></h1>
+      <p class="lead">浽乱鹿鼎记是一部以烽烟四起的乱世为舞台的长篇叙事作品。它写庙堂之谋，也写市井烟火；写权谋的锋利，也写普通人的犹疑与坚守。本页系统梳理浽乱鹿鼎记的剧情脉络、人物关系与章节看点，帮助新读者迅速进入这个世界，也让老读者在回望中看清那些被忽略的伏笔。</p>
+      <div class="badge-row">
+        <span class="badge">乱世江湖</span>
+        <span class="badge">群像叙事</span>
+        <span class="badge">家国抉择</span>
+        <span class="badge">六卷长篇</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#chapters">开始阅读导读</a>
+        <a class="btn btn-ghost" href="#roles">查看人物设定</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://picsum.photos/seed/xunluan-hero/720/460" alt="浽乱鹿鼎记卷轴与青铜鼎意象的概念视觉图" width="720" height="460" loading="eager">
+      <figcaption>浽乱鹿鼎记的视觉母题取自“鼎”与“卷轴”：鼎象征秩序与承诺，卷轴象征记忆与叙述。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="作品数据概览">
+  <div class="wrap">
+    <div class="stat"><b>6</b><small>长篇卷册</small></div>
+    <div class="stat"><b>128</b><small>章节正文</small></div>
+    <div class="stat"><b>24</b><small>核心人物档案</small></div>
+    <div class="stat"><b>2019</b><small>首卷面世年份</small></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">About the Work</span>
+      <h2>作品概览：浽乱鹿鼎记讲了一个怎样的故事</h2>
+      <p>浽乱鹿鼎记并不急于展示刀光剑影。它的开篇从一座即将封闭的漕运小城写起，用三天之内连续发生的三次失窃，把读者带入一个秩序正在松动、承诺随时可能作废的年代。</p>
+    </div>
+    <div class="intro-grid">
+      <div class="prose">
+        <p>浽乱鹿鼎记的核心设定是“鼎约”。所谓鼎约，是乱世中立下的口头誓约，约成之后须以一鼎为凭，鼎在则约在。故事围绕一只传说中曾镇压水患的旧鼎展开，各方势力都想得到它，却各怀不同解释：有人要借它重整地方秩序，有人要把它当作筹码换取权位，也有人只想守住祖上的一句承诺。</p>
+        <p>在浽乱鹿鼎记的叙事结构里，每一卷都由一条明线和一条暗线并行推进。明线是寻鼎的旅程，暗线是主角团成员之间不断变化的信任关系。两条线在中段交汇，产生全书最重要的转折：读者会发现，真正需要被寻回的并非一只器物，而是一套被反复践踏却仍然有效的信用机制。</p>
+        <blockquote class="quote">“浽乱鹿鼎记最打动人的地方，不是谁赢了，而是在所有人都可以放弃的时候，还有人认真对待一句旧话。”——读者社群共识评语</blockquote>
+        <p>语言风格方面，浽乱鹿鼎记保留了古典章回体的节奏感，但对话贴近现代口语，长句与短句交错出现，读起来不滞重。动作场面的描写克制而准确，更多笔墨留给了人物在关键时刻的心理摇摆，这也是浽乱鹿鼎记区别于同类作品的显著特征。</p>
+        <p>如果你第一次接触浽乱鹿鼎记，建议先读第一卷的第三章到第七章，那里集中呈现了作品的世界观与人物关系；再回到开头补足细节，会有完全不同的阅读体验。</p>
+      </div>
+      <div>
+        <figure class="media">
+          <img src="https://picsum.photos/seed/xunluan-intro/760/500" alt="浽乱鹿鼎记世界观中漕运小城的黄昏场景概念图" width="760" height="500" loading="lazy">
+          <figcaption>浽乱鹿鼎记第一卷的主要舞台：一座依赖漕运、也受制于漕运的江边小城。</figcaption>
+        </figure>
+        <div class="inline-actions">
+          <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chapters" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Chapter Guide</span>
+      <h2>章节导读：按兴趣筛选浽乱鹿鼎记的重点篇目</h2>
+      <p>下面整理了浽乱鹿鼎记中讨论度最高的十个章节。你可以通过关键词搜索，或点击标签按主题筛选；每一条都可以点赞与收藏，方便稍后回头细读。</p>
+    </div>
+
+    <div class="filter-panel">
+      <div class="filter-row">
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索章节</label>
+        <input type="search" id="searchInput" placeholder="搜索章节标题或简介，例如：鼎约、走私、审判……" autocomplete="off">
+        <button class="mini-btn" id="resetBtn" type="button">重置筛选</button>
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="主题标签筛选">
+        <button class="tag" type="button" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-tag="权谋" aria-pressed="false">权谋</button>
+        <button class="tag" type="button" data-tag="江湖" aria-pressed="false">江湖</button>
+        <button class="tag" type="button" data-tag="情感" aria-pressed="false">情感</button>
+        <button class="tag" type="button" data-tag="转折" aria-pressed="false">转折</button>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 10 个章节，可按关键词与标签组合筛选。</p>
+    </div>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-tags="权谋 转折" data-title="第三章 釜底抽薪">
+        <img src="https://picsum.photos/seed/xunluan-c1/640/400" alt="浽乱鹿鼎记第三章中粮仓谈判的场景插画" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第一 · 权谋 · 转折</span>
+          <h3>第三章 釜底抽薪</h3>
+          <p>粮仓一夜之间被搬空，各方随即否认。这一章确立了浽乱鹿鼎记“信息不对称”的叙事基调。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="128">♥ 128</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="江湖" data-title="第七章 江雾渡口">
+        <img src="https://picsum.photos/seed/xunluan-c2/640/400" alt="浽乱鹿鼎记第七章江雾渡口的夜行船与人物剪影插画" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第一 · 江湖</span>
+          <h3>第七章 江雾渡口</h3>
+          <p>津渡之上，一个无名船夫说出了全书第一句关于鼎约的关键证词，江湖线由此铺开。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="96">♥ 96</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="权谋" data-title="第十四章 盐引之争">
+        <img src="https://picsum.photos/seed/xunluan-c3/640/400" alt="浽乱鹿鼎记第十四章盐引账簿与官印的静物概念图" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第二 · 权谋</span>
+          <h3>第十四章 盐引之争</h3>
+          <p>一纸盐引牵出三方角力。浽乱鹿鼎记在此章第一次把经济命脉写成权谋的主角。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="151">♥ 151</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="情感" data-title="第二十一章 旧约未改">
+        <img src="https://picsum.photos/seed/xunluan-c4/640/400" alt="浽乱鹿鼎记第二十一章中年人物在灯下重读旧信的画面" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第二 · 情感</span>
+          <h3>第二十一章 旧约未改</h3>
+          <p>两代人的承诺在同一盏灯下被并列重读。这是浽乱鹿鼎记情感线最克制也最有力的一章。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="212">♥ 212</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="江湖 转折" data-title="第三十八章 断桥立鼎">
+        <img src="https://picsum.photos/seed/xunluan-c5/640/400" alt="浽乱鹿鼎记第三十八章断桥之上众人围鼎的场景插画" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第三 · 江湖 · 转折</span>
+          <h3>第三十八章 断桥立鼎</h3>
+          <p>全书第一次公开对立的场面。鼎被立在桥中，谁先退让，谁就失去解释权。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="187">♥ 187</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="权谋 江湖" data-title="第五十二章 走私账簿">
+        <img src="https://picsum.photos/seed/xunluan-c6/640/400" alt="浽乱鹿鼎记第五十二章夜间码头搬运货箱的叙事插画" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第四 · 权谋 · 江湖</span>
+          <h3>第五十二章 走私账簿</h3>
+          <p>账簿的出现让庙堂与江湖两条线彻底交织，浽乱鹿鼎记中期的信息密度在此达到高峰。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="143">♥ 143</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="情感" data-title="第六十六章 一碗冷粥">
+        <img src="https://picsum.photos/seed/xunluan-c7/640/400" alt="浽乱鹿鼎记第六十六章寒夜中一碗热粥与空椅的画面" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第四 · 情感</span>
+          <h3>第六十六章 一碗冷粥</h3>
+          <p>没有对峙，没有台词式的宣言，只有一碗被放凉的粥。浽乱鹿鼎记最日常的章节，却常被读者反复引用。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="234">♥ 234</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="转折" data-title="第八十一章 换名">
+        <img src="https://picsum.photos/seed/xunluan-c8/640/400" alt="浽乱鹿鼎记第八十一章档案卷宗与笔迹对照的静物图" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第五 · 转折</span>
+          <h3>第八十一章 换名</h3>
+          <p>一份档案被更换了署名。浽乱鹿鼎记的读者在此章意识到，前面七十章的人物关系需要重新评估。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="176">♥ 176</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="权谋 情感" data-title="第一百零三章 堂上对峙">
+        <img src="https://picsum.photos/seed/xunluan-c9/640/400" alt="浽乱鹿鼎记第一百零三章公堂之上双方陈述的场景图" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第五 · 权谋 · 情感</span>
+          <h3>第一百零三章 堂上对峙</h3>
+          <p>全书的辩论高峰。双方都不撒谎，但都选择性地沉默，浽乱鹿鼎记在此展现了叙事的公正性。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="198">♥ 198</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="转折 情感" data-title="第一百二十四章 鼎归原主">
+        <img src="https://picsum.photos/seed/xunluan-c10/640/400" alt="浽乱鹿鼎记终章青铜鼎被重新安放的仪式场景" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">卷第六 · 转折 · 情感</span>
+          <h3>第一百二十四章 鼎归原主</h3>
+          <p>浽乱鹿鼎记的收束并不圆满，却足够可信。鼎回到了它该在的地方，人各自散场。</p>
+          <div class="foot">
+            <button class="like" type="button" aria-pressed="false" data-count="265">♥ 265</button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyState" hidden>没有找到匹配的章节，试试更短的关键词，或点击“全部”标签重新查看。</p>
+    </div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Character Files</span>
+      <h2>人物设定：浽乱鹿鼎记中的四类关键角色</h2>
+      <p>浽乱鹿鼎记采用群像结构，但真正推动情节的始终是四类立场。理解这些立场，比记住名字更重要。</p>
+    </div>
+    <div class="chars">
+      <article class="char">
+        <img src="https://picsum.photos/seed/xunluan-r1/240/240" alt="浽乱鹿鼎记主角沈砚舟的人物形象设定图" width="240" height="240" loading="lazy">
+        <div>
+          <span class="role">寻鼎者</span>
+          <h3>沈砚舟</h3>
+          <p>出身漕帮子弟，原本只想查清父亲一桩旧案。他的可贵不在于聪明，而在于每次动摇之后仍愿意回到原点。浽乱鹿鼎记中他的成长线，其实就是“如何定义守信”的过程。</p>
+        </div>
+      </article>
+      <article class="char">
+        <img src="https://picsum.photos/seed/xunluan-r2/240/240" alt="浽乱鹿鼎记守约人陆知微的人物形象设定图" width="240" height="240" loading="lazy">
+        <div>
+          <span class="role">守约人</span>
+          <h3>陆知微</h3>
+          <p>地方书吏出身，熟悉每一条能用的与不能用的规矩。他说话总是留三分余地，却在关键节点不做退让。浽乱鹿鼎记的读者常指出：陆知微是全书写得最冷，也最热的人。</p>
+        </div>
+      </article>
+      <article class="char">
+        <img src="https://picsum.photos/seed/xunluan-r3/240/240" alt="浽乱鹿鼎记势家代表董崇渊的人物形象设定图" width="240" height="240" loading="lazy">
+        <div>
+          <span class="role">势家代表</span>
+          <h3>董崇渊</h3>
+          <p>并非脸谱化的反派。他相信秩序需要强硬手段来维护，为此可以牺牲部分人的利益。浽乱鹿鼎记对他始终保持距离，既不美化，也拒绝简化。</p>
+        </div>
+      </article>
+      <article class="char">
+        <img src="https://picsum.photos/seed/xunluan-r4/240/240" alt="浽乱鹿鼎记市井见证者阿棠的人物形象设定图" width="240" height="240" loading="lazy">
+        <div>
+          <span class="role">市井见证者</span>
+          <h3>阿棠</h3>
+          <p>江边茶棚的女儿，负责记录来往客人的闲话。她的存在让浽乱鹿鼎记拥有了一种民间视角：庙堂上的大决策，落到街巷里往往只变成一句传言。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Production Timeline</span>
+      <h2>创作年表：浽乱鹿鼎记的成书脉络</h2>
+      <p>从最初的三千字短篇，到如今的六卷长篇，浽乱鹿鼎记经历了三次结构重组。以下是关键节点。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="date">2019 年 5 月</span>
+        <h3>短篇雏形：江雾渡口</h3>
+        <p>最初的文本仅有三千字，只写了船夫的一段证词。后来这段证词被完整保留在浽乱鹿鼎记第七章。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2020 年 11 月</span>
+        <h3>世界观确立：鼎约体系</h3>
+        <p>创作团队花费半年梳理“鼎约”的规则边界，明确哪些事情可以做、哪些不能做，避免后期设定失控。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2021 年 8 月</span>
+        <h3>第一、二卷交付</h3>
+        <p>浽乱鹿鼎记前两卷定稿，确立“明线寻鼎、暗线猜人”的双轨叙事结构。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2022 年 6 月</span>
+        <h3>结构大修：换名一章前移</h3>
+        <p>第八十一章原本位于更靠后的位置，调整后使线索密度更均衡，也让读者的重读意愿明显提升。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2024 年 3 月</span>
+        <h3>第四、五卷完成</h3>
+        <p>引入“档案”作为叙事装置，白纸黑字的公文与人物口述形成互相校验的两套记录。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2025 年 12 月</span>
+        <h3>终卷定稿与全本校订</h3>
+        <p>浽乱鹿鼎记第一百二十四章完成，全套作品进入校订与注释整理阶段。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2>常见问答：关于浽乱鹿鼎记的十个问题</h2>
+      <p>以下问题来自读者来信与社群讨论，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>浽乱鹿鼎记适合什么样的读者？</summary>
+        <p>浽乱鹿鼎记节奏偏稳，重人物与逻辑，适合喜欢群像叙事、权谋推演和慢热故事的读者。如果你更偏好快节奏的动作场面，可以从第七章、第三十八章入手，再决定是否通读。</p>
+      </details>
+      <details>
+        <summary>浽乱鹿鼎记必须按顺序阅读吗？</summary>
+        <p>建议按卷序阅读。虽然部分章节可以独立成篇，但浽乱鹿鼎记中的人物认知是逐步修正的，跳过若干章节会错过重要的前情暗示。</p>
+      </details>
+      <details>
+        <summary>“浽乱”二字是什么意思？</summary>
+        <p>“浽”取水势不宁之意，与全书以水网、漕运为背景的设定呼应；“乱”指秩序崩解的时代。合起来指代那种表面平静、底下暗流涌动的状态。</p>
+      </details>
+      <details>
+        <summary>书中的“鼎约”是真实历史制度吗？</summary>
+        <p>鼎约是浽乱鹿鼎记虚构的设定，灵感来自古代以器物为凭的礼制传统，并非某一段可考证的真实制度。作品中对其规则做了完整自洽的定义。</p>
+      </details>
+      <details>
+        <summary>浽乱鹿鼎记有配套的注释或导读吗？</summary>
+        <p>有。本站的章节导读板块即为官方整理的辅助阅读材料，下一步还将补充人物关系图与时间线图示。</p>
+      </details>
+      <details>
+        <summary>为什么人物立场经常变化？</summary>
+        <p>这是浽乱鹿鼎记的刻意设计。作品希望呈现人在信息不足时的真实判断状态，因此角色会犯错、会改口，也会为之前的决定付出代价。</p>
+      </details>
+      <details>
+        <summary>终章为什么不给出圆满结局？</summary>
+        <p>浽乱鹿鼎记的收束强调可信度而非情绪安慰。鼎回到原位意味着制度恢复，但参与者的人生已被改变，这种不对称正是作品想保留的余味。</p>
+      </details>
+      <details>
+        <summary>是否提供电子版或纸质版？</summary>
+        <p>目前以纸质版与官方电子版同步发行，签售与活动信息会在合作联系板块更新。</p>
+      </details>
+    </div>
+
+    <div class="band" style="margin-top:2.6rem;">
+      <div>
+        <h2>订阅浽乱鹿鼎记创作手记</h2>
+        <p>每月一封邮件，包含未公开的人物小传、章节修订记录与读者提问精选。我们不做频繁推送，只在你需要时出现。</p>
+      </div>
+      <div>
+        <form class="field" id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+        <p class="hint" id="subHint">我们不会向第三方提供你的邮箱信息。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Contact</span>
+      <h2>合作联系：与浽乱鹿鼎记团队沟通</h2>
+      <p>影视改编洽谈、出版合作、读书会邀请与媒体采访，均可通过以下渠道联系我们。请在邮件标题中注明“浽乱鹿鼎记 + 合作类型”。</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(3,1fr);">
+      <article class="card">
+        <img src="https://picsum.photos/seed/xunluan-k1/640/400" alt="浽乱鹿鼎记团队办公桌上的稿件与校样照片" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">出版合作</span>
+          <h3>版本与版权</h3>
+          <p>包括多语种翻译授权、注释版与精装版规划，欢迎出版机构洽谈。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/xunluan-k2/640/400" alt="浽乱鹿鼎记读书会现场读者围坐讨论的照片" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">读者活动</span>
+          <h3>读书会与分享</h3>
+          <p>我们为高校社团与城市书店提供主题分享方案，可围绕浽乱鹿鼎记人物设定展开讨论。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://picsum.photos/seed/xunluan-k3/640/400" alt="浽乱鹿鼎记媒体采访现场麦克风与笔记本的照片" width="640" height="400" loading="lazy">
+        <div class="body">
+          <span class="meta">媒体采访</span>
+          <h3>宣传与报道</h3>
+          <p>提供官方剧照、作品简介与创作团队访谈安排，欢迎媒体朋友联系。</p>
+        </div>
+      </article>
+    </div>
+    <div class="inline-actions">
+      <button class="mini-btn" id="reportBtn" type="button">内容勘误反馈</button>
+      <button class="mini-btn" id="topBtn2" type="button">回到页面顶部</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>浽乱鹿鼎记</h4>
+        <p style="font-size:.88rem;">浽乱鹿鼎记是一个以乱世秩序与个人信义为核心的长篇叙事项目。我们希望用克制的语言、可靠的结构，讲一个经得起重读的故事。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">作品概览</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#roles">人物设定</a></li>
+          <li><a href="#timeline">创作年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#chapters">浽乱鹿鼎记剧情解析</a></li>
+          <li><a href="#roles">浽乱鹿鼎记人物设定</a></li>
+          <li><a href="#faq">浽乱鹿鼎记常见问题</a></li>
+          <li><a href="#contact">浽乱鹿鼎记合作联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li>读者社群：浽乱鹿鼎记书友会</li>
+          <li>合作邮箱：contact@xunluanludingji.example</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2019–2026 浽乱鹿鼎记 版权所有</span>
+      <span>本页内容围绕浽乱鹿鼎记剧情与人物设定整理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.textContent || '').toLowerCase();
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    filterNote.textContent = '当前显示 ' + shown + ' 个章节' + (currentTag === 'all' ? '' : '（标签：' + currentTag + '）') + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    currentTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.setAttribute('aria-pressed', t === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.setAttribute('aria-pressed', t.getAttribute('data-tag') === 'all' ? 'true' : 'false');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 */
+  function bindLike(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      count = pressed ? count - 1 : count + 1;
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.setAttribute('data-count', count);
+      btn.textContent = '♥ ' + count;
+    });
+  }
+  document.querySelectorAll('.like').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', fav ? 'false' : 'true');
+      btn.textContent = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏' : '已加入收藏，稍后可回看');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyLink.classList.add('done');
+      copyLink.textContent = '链接已复制';
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function(){
+        copyLink.classList.remove('done');
+        copyLink.textContent = '复制本页链接';
+      }, 2000);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, text: '浽乱鹿鼎记章节导读与人物设定', url: window.location.href})
+        .catch(function(){});
+    } else {
+      showToast('请复制地址栏链接，分享给同样喜欢浽乱鹿鼎记的朋友');
+    }
+  });
+
+  /* 反馈弹窗反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    if(window.confirm('确认提交内容勘误反馈？我们会尽快核对浽乱鹿鼎记相关章节信息。')){
+      showToast('反馈已提交，感谢你的校对');
+    } else {
+      showToast('已取消反馈');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subHint = document.getElementById('subHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subHint.textContent = '邮箱格式看起来不正确，请检查后再试一次。';
+      subHint.style.color = '#ffd9a8';
+      emailInput.focus();
+      return;
+    }
+    subHint.textContent = '订阅成功！下一封浽乱鹿鼎记创作手记将发送至 ' + val;
+    subHint.style.color = '#bfe6d8';
+    emailInput.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  function scrollTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+  toTop.addEventListener('click', scrollTop);
+  var topBtn2 = document.getElementById('topBtn2');
+  if(topBtn2) topBtn2.addEventListener('click', scrollTop);
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    targets.forEach(function(t, i){
+      if(t && t.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+  /* FAQ 单开模式（保持可折叠交互） */
+  var detailsList = Array.prototype.slice.call(document.querySelectorAll('.faq-list details'));
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        detailsList.forEach(function(o){ if(o !== d) o.open = false; });
+      }
+    });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
